@@ -1,0 +1,12 @@
+{
+  "name": "best-bubbly-dugong",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "parcel-bundler": "^1.6.1"
+  },
+  "scripts": {
+    "privacy:scan": "powershell -ExecutionPolicy Bypass -File scripts/privacy-scan.ps1"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,31 @@
+.component-container {
+  flex: 1;
+  width: 527px;
+  height: 434px;
+  display: flex;
+  position: relative;
+  max-width: 450px;
+  box-shadow: 5px 5px 10px 0px #909090;
+  transition: 0.3s;
+  align-items: center;
+  padding-top: var(--dl-space-space-twounits);
+  padding-left: var(--dl-space-space-twounits);
+  padding-right: var(--dl-space-space-twounits);
+  flex-direction: column;
+  padding-bottom: var(--dl-space-space-twounits);
+  background-color: var(--dl-color-gray-white);
+}
+.component-container:hover {
+  transform: scale(1.02);
+}
+.component-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+@media(max-width: 767px) {
+  .component-container {
+    width: 100%;
+    margin-right: 0px;
+    margin-bottom: var(--dl-space-space-twounits);
+  }
+}

@@ -1,0 +1,302 @@
+.my-tick-container {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-image: linear-gradient(135deg, rgb(32, 27, 121) 2.00%,rgb(0, 219, 222) 100.00%);
+}
+.my-tick-header {
+  width: 100%;
+  height: 108px;
+  display: flex;
+  position: relative;
+  max-width: 100%;
+  align-items: center;
+  padding-top: var(--dl-space-space-twounits);
+  padding-left: var(--dl-space-space-threeunits);
+  padding-right: var(--dl-space-space-threeunits);
+  padding-bottom: var(--dl-space-space-twounits);
+  justify-content: space-between;
+  background-color: #00357a;
+}
+.my-tick-navlink {
+  display: contents;
+}
+.my-tick-image {
+  width: 135px;
+  height: 135px;
+  text-decoration: none;
+}
+.my-tick-image1 {
+  top: 21px;
+  right: 71px;
+  width: 73px;
+  height: 72px;
+  position: absolute;
+  object-fit: cover;
+}
+.my-tick-thq-dropdown {
+  top: 29px;
+  right: 152px;
+  cursor: pointer;
+  display: inline-block;
+  position: absolute;
+  border-radius: var(--dl-radius-radius-radius2);
+}
+.my-tick-dropdown-toggle {
+  fill: #595959;
+  color: #595959;
+  width: 175px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  padding-top: var(--dl-space-space-halfunit);
+  padding-left: var(--dl-space-space-unit);
+  border-radius: var(--dl-radius-radius-radius2);
+  padding-right: var(--dl-space-space-unit);
+  padding-bottom: var(--dl-space-space-halfunit);
+}
+.my-tick-text {
+  color: #ffffff;
+  font-size: 25px;
+  font-style: normal;
+  text-align: center;
+  font-weight: 500;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.my-tick-dropdown-arrow {
+  transition: 0.3s;
+}
+.my-tick-dropdown-list {
+  left: 0%;
+  width: max-content;
+  display: none;
+  z-index: 100;
+  position: absolute;
+  min-width: 100%;
+  transition: 0.3s;
+  align-items: stretch;
+  border-color: #D9D9D9;
+  border-width: 1px;
+  border-radius: var(--dl-radius-radius-radius4);
+  flex-direction: column;
+  list-style-type: none;
+  background-color: var(--dl-color-gray-white);
+  list-style-position: inside;
+}
+.my-tick-dropdown {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  border-radius: var(--dl-radius-radius-radius2);
+}
+.my-tick-dropdown-toggle1 {
+  fill: #595959;
+  color: #595959;
+  width: 100%;
+  display: inline-flex;
+  transition: 0.3s;
+  align-items: center;
+  padding-top: var(--dl-space-space-halfunit);
+  padding-left: var(--dl-space-space-unit);
+  border-radius: var(--dl-radius-radius-radius4);
+  padding-right: var(--dl-space-space-unit);
+  padding-bottom: var(--dl-space-space-halfunit);
+  text-decoration: none;
+}
+.my-tick-dropdown-toggle1:hover {
+  fill: #fff;
+  color: #fff;
+  background-color: #595959;
+}
+.my-tick-text01 {
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+}
+.my-tick-dropdown1 {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  border-radius: var(--dl-radius-radius-radius2);
+}
+.my-tick-dropdown2 {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  border-radius: var(--dl-radius-radius-radius2);
+}
+.my-tick-dropdown-toggle2 {
+  fill: #595959;
+  color: #595959;
+  width: 100%;
+  display: inline-flex;
+  transition: 0.3s;
+  align-items: center;
+  padding-top: var(--dl-space-space-halfunit);
+  padding-left: var(--dl-space-space-unit);
+  border-radius: var(--dl-radius-radius-radius4);
+  padding-right: var(--dl-space-space-unit);
+  padding-bottom: var(--dl-space-space-halfunit);
+  text-decoration: none;
+}
+.my-tick-dropdown-toggle2:hover {
+  fill: #fff;
+  color: #fff;
+  background-color: #595959;
+}
+.my-tick-text02 {
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+}
+.my-tick-container1 {
+  top: 283px;
+  left: 131px;
+  width: 1240px;
+  height: 620px;
+  display: flex;
+  position: absolute;
+  max-width: auto;
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  transition: 0.3s;
+  align-items: flex-end;
+  padding-top: var(--dl-space-space-twounits);
+  padding-left: var(--dl-space-space-twounits);
+  padding-right: var(--dl-space-space-twounits);
+  flex-direction: column;
+  padding-bottom: var(--dl-space-space-twounits);
+  justify-content: flex-end;
+  background-color: var(--dl-color-gray-white);
+}
+.my-tick-container1:hover {
+  transform: scale(1.02);
+}
+.my-tick-text03 {
+  top: 26px;
+  left: 48px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text04 {
+  top: 82px;
+  left: 105px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text05 {
+  top: 164px;
+  left: 105px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text06 {
+  top: 164px;
+  left: 410px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text07 {
+  top: 82px;
+  left: 410px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text08 {
+  top: 82px;
+  left: 955px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text09 {
+  top: 83px;
+  left: 699px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text10 {
+  top: 164px;
+  left: 975px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text11 {
+  top: 165px;
+  left: 699px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text12 {
+  top: 26px;
+  left: 422px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text13 {
+  top: 23px;
+  right: 216px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text14 {
+  top: 27px;
+  left: 713px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.my-tick-text15 {
+  top: 179px;
+  left: 128px;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  font-size: 5rem;
+  font-style: normal;
+  font-weight: 400;
+}
+.my-tick-text16 {
+  top: 179px;
+  left: 128px;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  font-size: 5rem;
+  font-style: normal;
+  font-weight: 400;
+}
+@media(max-width: 767px) {
+  .my-tick-header {
+    padding-left: var(--dl-space-space-twounits);
+    padding-right: var(--dl-space-space-twounits);
+  }
+  .my-tick-container1 {
+    width: 100%;
+    margin-right: 0px;
+    margin-bottom: var(--dl-space-space-twounits);
+  }
+}
+@media(max-width: 479px) {
+  .my-tick-header {
+    padding: var(--dl-space-space-unit);
+  }
+}

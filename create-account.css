@@ -1,0 +1,87 @@
+.create-account-container {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+  background-image: linear-gradient(135deg, rgb(53, 45, 185) 2.00%,rgb(0, 214, 217) 100.00%);
+}
+.create-account-container1 {
+  top: 209px;
+  left: 418px;
+  width: 736px;
+  height: 435px;
+  display: flex;
+  position: absolute;
+  max-width: auto;
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  transition: 0.3s;
+  align-items: center;
+  padding-top: var(--dl-space-space-twounits);
+  padding-left: var(--dl-space-space-twounits);
+  padding-right: var(--dl-space-space-twounits);
+  flex-direction: column;
+  padding-bottom: var(--dl-space-space-twounits);
+  justify-content: center;
+  background-color: var(--dl-color-gray-white);
+}
+.create-account-container1:hover {
+  transform: scale(1.02);
+}
+.create-account-text {
+  top: 27px;
+  left: 227px;
+  position: absolute;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.create-account-textinput {
+  top: 101px;
+  left: 181px;
+  width: 377px;
+  height: 58px;
+  position: absolute;
+}
+.create-account-textinput1 {
+  top: 229px;
+  left: 181px;
+  width: 377px;
+  height: 58px;
+  position: absolute;
+}
+.create-account-textinput2 {
+  top: 165px;
+  left: 181px;
+  width: 377px;
+  height: 58px;
+  position: absolute;
+}
+.create-account-textinput3 {
+  top: 295px;
+  left: 181px;
+  width: 377px;
+  height: 58px;
+  position: absolute;
+}
+.create-account-navlink {
+  color: #ffffff;
+  right: 35px;
+  bottom: 34px;
+  position: absolute;
+  font-size: 20px;
+  transition: 0.3s;
+  border-width: 0px;
+  text-decoration: none;
+  background-color: #8dc6ff;
+}
+.create-account-navlink:hover {
+  transform: scale(1.02);
+}
+@media(max-width: 767px) {
+  .create-account-container1 {
+    width: 100%;
+    margin-right: 0px;
+    margin-bottom: var(--dl-space-space-twounits);
+  }
+}
